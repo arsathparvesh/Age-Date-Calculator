@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Age & Date Calculator</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Age & Date Calculator</h1>
+        <p>Discover your age and explore time</p>
+    </header>
+
+    <main class="container">
+
+        <nav class="tabs">
+            <button class="tab-btn active" id="ageTab">
+                Age Calculator
+            </button>
+
+            <button class="tab-btn" id="differenceTab">
+                Date Difference
+            </button>
+        </nav>
+
+        <section id="ageSection" class="calculator-section">
+
+            <h2>Calculate Your Age</h2>
+
+            <label for="dob">Enter Your Date of Birth</label>
+
+            <input type="date" id="dob">
+
+            <button id="calculateBtn">
+                Calculate Age
+            </button>
+
+            <div id="ageResult"></div>
+
+        </section>
+
+        <section id="differenceSection" class="calculator-section hidden">
+
+            <h2>Date Difference Calculator</h2>
+
+            <label for="date1">Start Date</label>
+            <input type="date" id="date1">
+
+            <label for="date2">End Date</label>
+            <input type="date" id="date2">
+
+            <button id="differenceBtn">
+                Calculate Difference
+            </button>
+
+            <div id="differenceResult"></div>
+
+        </section>
+
+    </main>
+
+    <script src="js/facts.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
